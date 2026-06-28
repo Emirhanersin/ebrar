@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="theme-color" content="#ff6aa9" />
+  <title>Ebrarıma ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-heart">❤️</div>
+    <p>Ebrar için hazırlanıyor...</p>
+  </div>
+
+  <div class="aurora"></div>
+  <div class="grain"></div>
+  <div id="stars"></div>
+  <div id="hearts"></div>
+  <div id="petals"></div>
+  <canvas id="confettiCanvas"></canvas>
+
+  <audio id="sadMusic" loop preload="auto">
+    <source src="music/music1.mp3" type="audio/mpeg" />
+  </audio>
+  <audio id="happyMusic" loop preload="auto">
+    <source src="music/music2.mp3" type="audio/mpeg" />
+  </audio>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-card glass reveal">
+        <div class="badge">Ebrarıma özel</div>
+        <h1>Ebrarıma</h1>
+        <p class="hero-text">Bazen bir kelime, kalbi çok kırar. Ben o hatayı yaptım... Şimdi senden içtenlikle özür dilemek istiyorum.</p>
+        <button class="primary-btn" id="startBtn">Kalbime Dokun ❤️</button>
+        <p class="small-note">Müzik telefonlarda bazen dokunmadan başlamaz; bu yüzden bu butona basman yeterli.</p>
+      </div>
+      <div class="scroll-hint">Aşağı kaydır <span>⌄</span></div>
+    </section>
+
+    <section class="section letter-section">
+      <div class="glass letter-card reveal">
+        <p class="section-kicker">Bir mektubum var...</p>
+        <h2>Özür dilerim aşkım</h2>
+        <div class="letter-text" id="letterText">
+          <p><strong>Ebrarıma,</strong></p>
+          <p>Biliyorum, söylediğim söz seni gerçekten kırdı. O anın öfkesi ya da düşüncesizliği hiçbir şekilde seni incitmemi haklı çıkarmaz. Bunun için içtenlikle özür diliyorum.</p>
+          <p>Sen benim için değer verdiğim, gülüşüyle içimi ısıtan çok özel birisin. Seni üzmek, son isteyeceğim şeydi. Keşke zamanı geri alabilsem de o sözü hiç söylemeseydim. Ama bunu değiştiremiyorum; sadece hatamı kabul edip telafi etmek için elimden geleni yapabilirim.</p>
+          <p>Senden tek istediğim, beni affetmen. Çünkü seni kırmak istemedim ve bir daha aynı hatayı yapmamak için gerçekten dikkat edeceğim.</p>
+          <p>Umarım bu satırları okurken, söylediğim o kötü söz yerine sana karşı hissettiğim sevgiyi görebilirsin. Sen benim için çok değerlisin, aşkımmmmm. ❤️</p>
+          <p><strong>Seni gerçekten çok seviyorum. ❤️</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section memories-section">
+      <div class="title-block reveal">
+        <p class="section-kicker">Bizim anılarımız</p>
+        <h2>Her fotoğraf başka bir kalp atışı</h2>
+      </div>
+      <div class="gallery">
+        <article class="photo-card reveal"><img src="img/1.jpg" alt="Anımız 1"><div><span>01</span><p>Seninle her anım çok güzel...</p></div></article>
+        <article class="photo-card reveal"><img src="img/2.jpg" alt="Anımız 2"><div><span>02</span><p>Gülüşün içimi ısıtıyor.</p></div></article>
+        <article class="photo-card reveal"><img src="img/3.jpg" alt="Anımız 3"><div><span>03</span><p>İyi ki hayatımdasın.</p></div></article>
+        <article class="photo-card reveal"><img src="img/4.jpg" alt="Anımız 4"><div><span>04</span><p>Sen benim en güzel tesadüfümsün.</p></div></article>
+        <article class="photo-card reveal"><img src="img/5.jpg" alt="Anımız 5"><div><span>05</span><p>Her karede ayrı bir mutluluk var.</p></div></article>
+        <article class="photo-card reveal"><img src="img/6.jpg" alt="Anımız 6"><div><span>06</span><p>Kalbim hep seninle.</p></div></article>
+        <article class="photo-card reveal"><img src="img/7.jpg" alt="Anımız 7"><div><span>07</span><p>Birlikte daha güzel günlere...</p></div></article>
+        <article class="photo-card reveal"><img src="img/8.jpg" alt="Anımız 8"><div><span>08</span><p>Sonsuza kadar seni sevmek istiyorum.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section promise-section">
+      <div class="glass promise-card reveal">
+        <p class="section-kicker">Sözüm söz</p>
+        <h2>Bir daha seni böyle kırmamak için daha dikkatli olacağım.</h2>
+        <div class="promise-grid">
+          <div><b>01</b><p>Daha düşünceli konuşacağım.</p></div>
+          <div><b>02</b><p>Kalbini kıracak sözlerden uzak duracağım.</p></div>
+          <div><b>03</b><p>Sana değerimi sadece sözle değil, davranışlarımla göstereceğim.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section forgive-section">
+      <div class="glass forgive-card reveal">
+        <div class="big-heart">❤️</div>
+        <p class="section-kicker">Son bir soru...</p>
+        <h2>Beni affeder misin Ebrar?</h2>
+        <div class="buttons">
+          <button class="yes-btn" id="yesBtn">Affettim ❤️</button>
+          <button class="no-btn" id="noBtn">Hayır 🥺</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="success" id="successScreen">
+    <div class="success-box">
+      <div class="success-heart">💖</div>
+      <h2>Teşekkür ederim aşkım</h2>
+      <p>Seni çok seviyorum Ebrar. Bundan sonra kalbini kırmamak için daha dikkatli olacağım. ❤️</p>
+      <p>❤️LÜTFEN SANA OLAN SEVGİMİ BOŞA ÇIKARMA❤️</p>
+      <button id="closeSuccess">Sayfaya dön</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
